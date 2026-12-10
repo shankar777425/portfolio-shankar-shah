@@ -768,26 +768,3 @@ img, svg, video, canvas { max-width: 100%; }
 }
 
 
-/* INTRO NAME - MOBILE ONLY */
-@media screen and (max-width: 700px) {
-
-    .identity h1 {
-        display: flex !important;
-        flex-direction: row !important;
-        flex-wrap: nowrap !important;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        white-space: nowrap;
-        gap: 0;
-    }
-
-    .signature-name {
-        display: inline-block;
-        white-space: nowrap !important;
-        font-size: clamp(17px, 5.8vw, 32px) !important;
-        letter-spacing: 0 !important;
-    }
-
-}
-
