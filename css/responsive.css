@@ -1,0 +1,746 @@
+
+/* ==========================================
+   SHANKAR PORTFOLIO
+   RESPONSIVE STYLESHEET
+========================================== */
+
+/* ---------- LAPTOPS ---------- */
+
+@media (max-width: 1200px) {
+    .main-nav {
+        padding: 0 3%;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-link {
+        font-size: 9px;
+    }
+
+    .nav-status {
+        font-size: 8px;
+    }
+
+    .section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .home-content {
+        gap: 45px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ---------- SMALL LAPTOPS / TABLETS ---------- */
+
+@media (max-width: 900px) {
+    :root {
+        --nav-height: 70px;
+    }
+
+    .main-nav {
+        min-height: var(--nav-height);
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 12px 4%;
+        gap: 10px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 22px;
+        padding: 4px 0 8px;
+        scrollbar-width: thin;
+        scrollbar-color: #1679bd transparent;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        height: 3px;
+    }
+
+    .nav-links::-webkit-scrollbar-thumb {
+        background: #1679bd;
+        border-radius: 5px;
+    }
+
+    .nav-link {
+        flex-shrink: 0;
+        font-size: 9px;
+    }
+
+    .nav-status {
+        margin-left: auto;
+    }
+
+    .home-section {
+        min-height: auto;
+        padding-top: 90px;
+    }
+
+    .home-content {
+        grid-template-columns: 1fr 0.75fr;
+        gap: 30px;
+    }
+
+    .home-name {
+        font-size: clamp(55px, 8vw, 75px);
+    }
+
+    .home-title {
+        font-size: 25px;
+    }
+
+    .profile-location {
+        right: -28px;
+    }
+
+    .about-grid,
+    .goals-content {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-preview {
+        min-height: 390px;
+    }
+
+    .experience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .certifications-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-box {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- TABLETS ---------- */
+
+@media (max-width: 650px) {
+    .section {
+        padding: 85px 5%;
+    }
+
+    .section-heading {
+        gap: 13px;
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .section-number {
+        min-width: 36px;
+        font-size: 10px;
+    }
+
+    .home-section {
+        padding-top: 65px;
+    }
+
+    .home-content {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .home-left {
+        max-width: 100%;
+    }
+
+    .home-name {
+        font-size: clamp(54px, 13vw, 76px);
+        letter-spacing: 0px;
+    }
+
+    .home-title {
+        font-size: 24px;
+    }
+
+    .home-description {
+        font-size: 13px;
+    }
+
+    .home-right {
+        width: min(330px, 85%);
+    }
+
+    .profile-location {
+        right: -30px;
+    }
+
+    .profile-year {
+        left: -27px;
+    }
+
+    .home-bottom {
+        margin-top: 50px;
+    }
+
+    .about-text,
+    .about-data {
+        padding: 25px;
+    }
+
+    .education-timeline::before {
+        left: 18px;
+    }
+
+    .education-item {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .education-date {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 0 0 9px;
+        text-align: left;
+    }
+
+    .education-marker {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        width: 36px;
+        height: 36px;
+        margin: 0;
+    }
+
+    .education-content {
+        grid-column: 2;
+        grid-row: 2;
+        padding: 22px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .experience-grid,
+    .milestones-list {
+        grid-template-columns: 1fr;
+    }
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-card h3 {
+        min-height: 0;
+    }
+
+    .project-info,
+    .project-preview {
+        padding: 22px;
+    }
+
+    .project-preview {
+        min-height: 330px;
+    }
+
+    .window-body {
+        grid-template-columns: 80px 1fr;
+    }
+
+    .preview-sidebar {
+        padding: 12px 6px;
+    }
+
+    .preview-menu {
+        font-size: 6px;
+    }
+
+    .contact-box {
+        padding: 27px;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-footer {
+        justify-content: flex-start;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ---------- MOBILE PHONES ---------- */
+
+@media (max-width: 420px) {
+    :root {
+        --nav-height: 64px;
+    }
+
+    .main-nav {
+        padding: 11px 4%;
+    }
+
+    .logo-mark {
+        width: 33px;
+        height: 33px;
+        font-size: 17px;
+    }
+
+    .logo-text {
+        font-size: 11px;
+    }
+
+    .nav-status {
+        font-size: 7px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 8px;
+    }
+
+    .section {
+        padding: 70px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .section-kicker {
+        font-size: 8px;
+    }
+
+    .home-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .home-name {
+        font-size: 54px;
+    }
+
+    .home-title {
+        font-size: 21px;
+    }
+
+    .home-tagline {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+    .home-description {
+        font-size: 12px;
+    }
+
+    .home-buttons {
+        gap: 10px;
+    }
+
+    .btn {
+        min-height: 43px;
+        padding: 0 13px;
+        font-size: 8px;
+        gap: 10px;
+    }
+
+    .home-tech {
+        gap: 8px;
+        font-size: 8px;
+    }
+
+    .home-bottom {
+        font-size: 7px;
+    }
+
+    .about-text,
+    .about-data {
+        padding: 21px;
+    }
+
+    .about-text h3 {
+        font-size: 27px;
+    }
+
+    .about-text p,
+    .goals-main p {
+        font-size: 12px;
+    }
+
+    .education-content {
+        padding: 18px;
+    }
+
+    .education-content h3 {
+        font-size: 15px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-card {
+        min-height: 0;
+    }
+
+    .skill-card p {
+        min-height: 0;
+    }
+
+    .learning-list {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-item {
+        padding: 13px;
+    }
+
+    .interest-list {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .project-info,
+    .project-preview {
+        padding: 18px;
+    }
+
+    .project-info h3 {
+        font-size: 34px;
+    }
+
+    .project-preview {
+        min-height: 280px;
+    }
+
+    .window-body {
+        grid-template-columns: 66px 1fr;
+        min-height: 245px;
+    }
+
+    .preview-main {
+        padding: 12px 8px;
+    }
+
+    .preview-stats {
+        gap: 4px;
+    }
+
+    .preview-stats div {
+        padding: 8px 4px;
+    }
+
+    .preview-stats small {
+        font-size: 5px;
+    }
+
+    .preview-stats strong {
+        font-size: 13px;
+    }
+
+    .chart-bars {
+        height: 75px;
+        gap: 5px;
+    }
+
+    .experience-card {
+        padding: 23px;
+    }
+
+    .certificate-card {
+        padding: 22px;
+    }
+
+    .goals-main {
+        padding: 24px;
+    }
+
+    .goals-vision {
+        padding: 13px;
+        gap: 8px;
+    }
+
+    .vision-card {
+        min-height: 115px;
+        padding: 13px;
+    }
+
+    .vision-card strong {
+        font-size: 9px;
+    }
+
+    .long-term-goal {
+        padding: 21px;
+    }
+
+    .contact-box {
+        padding: 22px;
+    }
+
+    .contact-content h2 {
+        font-size: 31px;
+    }
+
+    .terminal-body {
+        padding: 14px;
+        font-size: 9px;
+    }
+
+    .contact-info > *,
+    .contact-placeholder {
+        padding: 15px;
+    }
+}
+
+/* ---------- BACKGROUND ON MOBILE ---------- */
+
+@media (max-width: 650px) {
+    body::before {
+        background-attachment: scroll;
+        background-position: center top;
+    }
+}
+
+/* ---------- REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .home-bottom .scroll-arrow,
+    .profile-scan {
+        animation: none;
+    }
+
+    .btn,
+    .skill-card,
+    .experience-card,
+    .certificate-card,
+    .education-content {
+        transition: none;
+    }
+}
+
+/* ==========================================================
+   MOBILE RESPONSIVENESS PATCH
+   Loaded after style.css so these rules take priority.
+========================================================== */
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: rgba(0, 190, 255, 0.08);
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 19px;
+    height: 2px;
+    border-radius: 2px;
+    background: #eaf7ff;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+img, svg, video, canvas { max-width: 100%; }
+.section-container, .home-content, .home-bottom,
+.home-left, .home-right, .about-text, .about-data,
+.project-info, .project-preview, .contact-content {
+    min-width: 0;
+}
+
+@media (max-width: 760px) {
+    :root { --nav-height: 68px; }
+    html { scroll-padding-top: 82px; }
+
+    .main-nav {
+        position: sticky;
+        top: 0;
+        min-height: var(--nav-height);
+        height: auto;
+        padding: 10px 5%;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .nav-logo { margin-right: auto; }
+
+    .menu-toggle {
+        display: flex;
+        flex: 0 0 auto;
+    }
+
+    .nav-links {
+        order: 4;
+        display: none;
+        width: 100%;
+        max-height: min(65vh, 440px);
+        padding: 12px;
+        margin: 0;
+        overflow-y: auto;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 2px;
+        background: rgba(4, 11, 29, 0.98);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+    }
+
+    .nav-links.is-open { display: flex; }
+
+    .nav-link {
+        display: block;
+        width: 100%;
+        padding: 12px 10px;
+        font-size: 11px;
+        border-radius: 6px;
+    }
+
+    .nav-link::after { display: none; }
+
+    .nav-link:hover, .nav-link.active {
+        background: rgba(0, 190, 255, 0.09);
+    }
+
+    .nav-status { margin-left: 0; font-size: 8px; }
+
+    .section {
+        padding: 78px 6%;
+        scroll-margin-top: 78px;
+    }
+
+    .home-section {
+        min-height: auto;
+        padding-top: 64px;
+        padding-bottom: 28px;
+    }
+
+    .home-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 42px;
+    }
+
+    .home-name {
+        font-size: clamp(52px, 12vw, 76px);
+        line-height: 1.08;
+    }
+
+    .home-right {
+        width: min(340px, 88%);
+        margin: 0 auto;
+    }
+
+    .profile-location { right: -24px; }
+    .profile-year { left: -22px; }
+
+    .home-bottom {
+        margin-top: 38px;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .about-grid, .goals-content, .contact-box {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .experience-grid, .certifications-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .project-card { grid-template-columns: minmax(0, 1fr); }
+    .project-preview { width: 100%; min-width: 0; }
+    .contact-info { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 480px) {
+    .main-nav { padding: 9px 4%; }
+    .logo-text { font-size: 10px; }
+    .nav-status { display: none; }
+
+    .section { padding: 66px 5%; }
+    .section-heading { gap: 12px; margin-bottom: 34px; }
+    .section-heading h2 { font-size: clamp(27px, 8vw, 34px); }
+
+    .home-section { padding-top: 52px; }
+    .home-label { flex-wrap: wrap; line-height: 1.7; }
+    .home-name { font-size: clamp(48px, 14vw, 64px); }
+    .home-title { font-size: 21px; }
+    .home-description { font-size: 13px; line-height: 1.8; }
+
+    .home-buttons { align-items: stretch; }
+    .home-buttons .btn { flex: 1 1 145px; }
+    .home-tech { gap: 9px; font-size: 8px; }
+    .home-bottom { align-items: flex-start; flex-direction: column; }
+
+    .about-text, .about-data, .project-info,
+    .project-preview, .contact-box { padding: 20px; }
+
+    .skills-grid, .experience-grid, .certifications-grid,
+    .milestones-list { grid-template-columns: minmax(0, 1fr); }
+
+    .education-item { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+    .education-marker { width: 32px; height: 32px; }
+    .education-content { padding: 17px; }
+
+    .window-body { grid-template-columns: 58px minmax(0, 1fr); }
+    .preview-sidebar, .preview-main { min-width: 0; }
+    .preview-main { padding: 10px 7px; }
+    .preview-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .contact-content h2 { font-size: clamp(27px, 8vw, 34px); }
+    .portfolio-footer { gap: 12px; text-align: left; }
+}
+
+@media (max-width: 360px) {
+    .home-name { font-size: 46px; }
+    .home-buttons { flex-direction: column; }
+    .home-buttons .btn { width: 100%; }
+    .section-heading h2 { font-size: 26px; }
+    .profile-card-top, .profile-card-bottom { font-size: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
