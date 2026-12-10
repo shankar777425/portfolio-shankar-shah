@@ -767,4 +767,36 @@ img, svg, video, canvas { max-width: 100%; }
     }
 }
 
+/* MOBILE INTRO NAME FIX */
+@media screen and (max-width: 480px) {
+
+    .intro .core {
+        width: 100% !important;
+    }
+
+    .intro .identity {
+        width: 100% !important;
+    }
+
+    .intro .identity h1 {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        letter-spacing: 0 !important;
+    }
+
+    .intro .identity h1 .signature-name {
+        display: inline-block !important;
+        white-space: nowrap !important;
+        font-size: clamp(34px, 13.5vw, 50px) !important;
+        letter-spacing: 0 !important;
+        line-height: 1.2 !important;
+    }
+
+}
+
 
