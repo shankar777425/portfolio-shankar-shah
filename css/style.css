@@ -2201,3 +2201,15 @@ body {
     transform: scale(1.12);
 }
 
+/* OFFICIAL GMAIL LOGO */
+.contact-info .gmail img {
+    display: block;
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+}
+
+.contact-info .gmail:hover img {
+    filter: drop-shadow(0 0 8px rgba(234, 67, 53, 0.65));
+}
+
