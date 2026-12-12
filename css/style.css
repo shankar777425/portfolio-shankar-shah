@@ -1863,3 +1863,20 @@ a {
     margin-left: auto;
     margin-right: auto;
 }
+
+.contact-placeholder {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-placeholder:hover {
+    transform: translateY(-4px);
+}
+
+.contact-placeholder strong {
+    color: #ffffff;
+}
