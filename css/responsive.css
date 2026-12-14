@@ -806,5 +806,7 @@ img, svg, video, canvas { max-width: 100%; }
         letter-spacing: 1px !important;
     }
 }
-
-
+/* Smaller homepage name */
+#home .home-name {
+    font-size: clamp(2rem, 5vw, 3rem);
+}
